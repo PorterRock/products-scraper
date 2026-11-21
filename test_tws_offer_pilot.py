@@ -68,6 +68,11 @@ class TwsOfferPilotTests(unittest.TestCase):
         self.assertIsNone(model_name('JBL Tune Flex 2 NC Ghost Edition Siyah', 'JBL'))
         self.assertIsNone(model_name('JBL Wave Flex 2 Yedek Şarj Kutusu', 'JBL'))
 
+    def test_freeclip_2_and_2_s_are_different_models(self):
+        self.assertEqual(model_name('Huawei FreeClip 2 Siyah Bluetooth Kulaklık', 'Huawei'), 'Huawei FreeClip 2')
+        for title in ('Huawei FreeClip 2 S Uzay Gümüşü', 'Huawei FreeClip 2S Uzay Grisi', 'Huawei FreeClip 2-S'):
+            self.assertIsNone(model_name(title, 'Huawei'), title)
+
     def test_pair_requires_same_gtin_and_two_legal_identities(self):
         first = {'platform': 'Vatan Bilgisayar', 'gtin13': '6941812791271', 'price': 800,
                  'url': 'https://vatan.example/white', '_legal_name': 'vatan bilgisayar'}

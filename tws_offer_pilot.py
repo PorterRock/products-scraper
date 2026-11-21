@@ -89,7 +89,7 @@ NEW_MODELS = (
     ('Xiaomi', 'Redmi Buds 6', r'redmi buds 6(?! play| active| lite| pro| plus)'),
     ('Xiaomi', 'Buds 5', r'xiaomi buds 5(?! pro| lite| plus)'),
     ('Xiaomi', 'Buds 5 Pro', r'xiaomi buds 5 pro(?! wi fi)'),
-    ('Huawei', 'FreeClip 2', r'freeclip ?2(?! pro| plus)'),
+    ('Huawei', 'FreeClip 2', r'freeclip ?2(?! ?s\b| pro| plus)'),
     ('Huawei', 'FreeBuds Pro 5', r'freebuds pro ?5'),
     ('Huawei', 'FreeBuds 6', r'freebuds 6(?! i\b| s\b| pro\b| se\b)'),
     ('Samsung', 'Galaxy Buds FE', r'galaxy buds fe'),
