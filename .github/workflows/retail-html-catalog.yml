@@ -31,7 +31,7 @@ concurrency:
 
 jobs:
   crawl:
-    if: github.repository == 'SalmanOz/products-scraper' && github.ref == 'refs/heads/main'
+    if: github.repository == 'PorterRock/products-scraper' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 85
     environment: site-catalog

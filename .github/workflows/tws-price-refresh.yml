@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   refresh:
-    if: github.repository == 'SalmanOz/products-scraper' && github.ref == 'refs/heads/main'
+    if: github.repository == 'PorterRock/products-scraper' && github.ref == 'refs/heads/main'
     runs-on: ${{ inputs.collection == 'macos' && 'macos-latest' || 'ubuntu-latest' }}
     environment: site-catalog
     timeout-minutes: 30
